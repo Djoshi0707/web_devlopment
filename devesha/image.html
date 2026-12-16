@@ -1,0 +1,27 @@
+<html>
+<head>
+    <title>Image Upload</title>
+</head>
+<body>
+
+    <h2>Upload Your Image</h2>
+
+    <input type="file" id="image" accept="image/*">
+
+    <br><br>
+
+    <img id="preview" width="300">
+
+    <script>
+        document.getElementById("image").onchange = function(event) {
+            let file = event.target.files[0];
+
+            if (file) {
+                document.getElementById("preview").src =
+                    URL.createObjectURL(file);
+            }
+        };
+    </script>
+
+</body>
+</html>
