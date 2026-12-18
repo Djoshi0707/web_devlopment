@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shaddi.com Registration</title>
+    <style>
+           body 
+           {
+    font-family: Arial;
+    background-image: url("wedding.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 20px;
+        }
+
+        .container {
+    width: 400px;
+    margin: 30px auto;
+    background: rgba(255, 255, 255, 0.90);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px gray;
+}
+
+        h1 {
+            text-align: center;
+            color: #e91e63;
+        }
+
+        p {
+            text-align: center;
+            color: gray;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 9px;
+            margin-top: 5px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background: #e91e63;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c2185b;
+        }
+
+        #msg {
+            color: green;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Shaddi.com</h1>
+    <p>Find Your Perfect Life Partner ❤️</p>
+
+    <h3>Create Your Account</h3>
+
+    <form onsubmit="register(event)">
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Password</label>
+        <input type="password" placeholder="Enter password" required>
+
+        <label>Date of Birth</label>
+        <input type="date" required>
+
+        <label>Gender</label>
+        <select required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Religion</label>
+        <select required>
+            <option value="">Select Religion</option>
+            <option>Hindu</option>
+            <option>Muslim</option>
+            <option>Christian</option>
+            <option>Sikh</option>
+            <option>Other</option>
+        </select>
+
+        <label>Mobile Number</label>
+        <input type="tel" placeholder="Enter mobile number"
+               pattern="[0-9]{10}" required>
+
+        <label>Country</label>
+        <select required>
+            <option value="">Select Country</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>Canada</option>
+        </select>
+
+        <label>Profile Created By</label>
+        <select required>
+            <option value="">Select</option>
+            <option>Self</option>
+            <option>Parents</option>
+            <option>Sibling</option>
+            <option>Relative</option>
+            <option>Friend</option>
+        </select>
+
+        <button type="submit">Register Now</button>
+
+        <p id="msg"></p>
+
+    </form>
+</div>
+
+<script>
+function register(event) {
+    event.preventDefault();
+    document.getElementById("msg").innerHTML =
+        "Registration Successful!";
+}
+</script>
+
+</body>
+</html>
